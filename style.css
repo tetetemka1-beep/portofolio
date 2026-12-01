@@ -1,0 +1,263 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    color: #000;
+}
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    background: rgba(255,255,255,0.9);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 6%;
+}
+
+.logo {
+    font-size: 22px;
+    font-style: italic;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.navbar a:hover {
+    border-bottom: 2px solid black;
+}
+section {
+    min-height: 100vh;
+    padding: 120px 8% 60px;
+    scroll-margin-top: 70px;
+    background-color: #f5f5f5;
+    background-image: url("Misty\ Monochrome\ Mountain\ Peaks.png");
+}
+
+/* HOME */
+.home {
+    display: flex;
+    align-items: center;
+}
+
+.home-content {
+    width: 100%;
+}
+
+.small-text {
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+.home h1 {
+    font-size: clamp(55px, 9vw, 90px);
+    font-weight: 900;
+    font-style: italic;
+    line-height: 0.9;
+    margin-bottom: 20px;
+}
+
+.home p {
+    font-weight: bold;
+    line-height: 1.5;
+}
+
+.btn {
+    display: inline-block;
+    background: black;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.social-icons {
+    display: flex;
+    gap: 30px;
+    margin-top: 40px;
+    font-size: 35px;
+}
+
+/* ABOUT */
+.about {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    max-width: 400px;
+    border: 2px solid black;
+}
+
+.about-content {
+    flex: 1;
+}
+
+.about-content h2 {
+    font-size: 50px;
+    font-style: italic;
+    margin: 15px 0;
+}
+
+.about-content p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.about-content h3 {
+    margin-top: 40px;
+    font-size: 25px;
+}
+
+/* SKILLS */
+.skills h1 {
+    font-size: 65px;
+    font-style: italic;
+}
+
+.skill-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.skill-box {
+    border: 2px solid black;
+    border-radius: 15px;
+    padding: 25px;
+    min-height: 130px;
+}
+
+.skill-box h2 {
+    font-size: 35px;
+    font-style: italic;
+}
+
+.skill-box h3 {
+    font-size: 20px;
+}
+
+.skill-box p {
+    margin-top: 10px;
+}
+
+/* PROJECTS */
+.projects h1 {
+    font-size: 65px;
+    font-style: italic;
+    margin: 15px 0;
+}
+
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.project-box {
+    border: 2px solid black;
+    padding: 35px;
+    border-radius: 15px;
+    min-height: 180px;
+}
+
+.project-box h2 {
+    margin-bottom: 20px;
+}
+
+/* CONTACT */
+.contact {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.contact-left {
+    flex: 1;
+}
+
+.contact-left h1 {
+    font-size: clamp(50px, 8vw, 85px);
+    font-style: italic;
+    line-height: 0.95;
+    margin: 20px 0;
+}
+
+.contact-right {
+    flex: 1;
+    border-left: 2px solid black;
+    padding-left: 40px;
+}
+
+.contact-right p {
+    font-weight: bold;
+    margin: 35px 0;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar ul {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .navbar a {
+        font-size: 10px;
+    }
+
+    .about,
+    .contact {
+        flex-direction: column;
+    }
+
+    .skill-container,
+    .project-container {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-right {
+        border-left: none;
+        border-top: 2px solid black;
+        padding: 20px 0;
+        width: 100%;
+    }
+}
